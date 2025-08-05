@@ -1,0 +1,33 @@
+
+body {
+    background-color: #1a0033;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+h1, h2, h3 {
+    color: white;
+    text-align: center;
+}
+.stButton>button {
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-weight: bold;
+}
+.upload-button {
+    background-color: #ff3860 !important;
+    color: white !important;
+}
+.run-button {
+    background-color: #2e0066 !important;
+    color: white !important;
+}
+.download-button {
+    background-color: #00d1b2 !important;
+    color: white !important;
+}
+.result-card {
+    background-color: #2b0057;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
